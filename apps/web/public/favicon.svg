@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Victoria</title>
+  <circle cx="16" cy="16" r="16" fill="#141311"/>
+  <circle cx="16" cy="16" r="14.5" fill="none" stroke="#a6843d" stroke-width="0.8"/>
+  <path fill="#f0d48a" d="M8.4 9.1h2.9l4.7 12.4 4.7-12.4h2.9L17.2 23.6h-2.4z"/>
+</svg>

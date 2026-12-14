@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // El navegador no lee ni escribe inventario.
+    // Firebase Admin, usado solo por el API, no pasa por estas reglas.
+    // Un cliente con el SDK web sigue bloqueado aunque conozca el project id.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

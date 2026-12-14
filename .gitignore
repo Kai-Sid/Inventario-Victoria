@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+apps/web/dist/
+apps/api/dist/
+packages/domain/dist/
+*.tsbuildinfo
+.firebase/
+firestore-debug.log
+ui-debug.log

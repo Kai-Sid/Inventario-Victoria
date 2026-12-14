@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #24211d;
+  background: #f5f0e7;
+  font-family: Outfit, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #c49a3a;
+  outline-offset: 2px;
+}
+
+input[type="checkbox"] {
+  accent-color: #c49a3a;
+}
+
+::selection {
+  background: #e1c477;
+  color: #141311;
+}
+
+main h1 {
+  color: #141311;
+  letter-spacing: -0.02em;
+}
+
+@layer components {
+  .panel {
+    @apply rounded-2xl border border-line bg-card shadow-card;
+  }
+
+  .panel tbody tr {
+    @apply transition-colors;
+  }
+
+  .panel tbody tr:hover {
+    background: rgba(245, 240, 231, 0.8);
+  }
+}

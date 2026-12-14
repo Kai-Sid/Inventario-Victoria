@@ -1,0 +1,22 @@
+{
+  "name": "victoria-inventario",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run build -w @victoria/domain && concurrently -n domain,api,web -c gray,cyan,magenta \"npm run dev -w @victoria/domain\" \"npm run dev -w @victoria/api\" \"npm run dev -w @victoria/web\"",
+    "build": "npm run build -w @victoria/domain && npm run build -w @victoria/api && npm run build -w @victoria/web",
+    "test": "npm run test -w @victoria/domain && npm run build -w @victoria/domain && npm run test -w @victoria/api",
+    "typecheck": "npm run typecheck -w @victoria/domain && npm run build -w @victoria/domain && npm run typecheck -w @victoria/api && npm run typecheck -w @victoria/web"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
